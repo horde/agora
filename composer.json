@@ -11,21 +11,17 @@
             "role": "lead"
         }
     ],
-    "time": "2021-03-21",
-    "repositories": [
-        {
-            "type": "composer",
-            "url": "https://horde-satis.maintaina.com/"
-        }
-    ],
+    "time": "2026-12-19",
+    "repositories": [],
     "require": {
-        "horde/horde-installer-plugin": "*",
+        "horde/horde-installer-plugin": "^3 || ^2",
         "php": "^8",
         "horde/horde": "^6",
         "horde/base": "^6",
         "horde/core": "^3",
         "horde/db": "^3"
     },
+    "require-dev": {},
     "suggest": {},
     "autoload": {
         "classmap": [
@@ -33,6 +29,20 @@
         ],
         "psr-4": {
             "Horde\\Agora\\": "src/"
+        }
+    },
+    "autoload-dev": {},
+    "bin": [
+        "bin/agora-phorum2agora"
+    ],
+    "config": {
+        "allow-plugins": {
+            "horde/horde-installer-plugin": true
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-FRAMEWORK_6_1": "1.x-dev"
         }
     }
 }
